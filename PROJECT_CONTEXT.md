@@ -137,3 +137,7 @@ Work/Astra debe:
 ## M4 — aprobación del propietario (2026-11-20)
 
 Gabriel González aprobó M4 para continuar la V1. En su iPhone 17 Pro Max con iOS 27.2 y Safari completó 25/25 comprobaciones visuales y funcionales sin problemas reportados. Android/Chrome queda pendiente de validación física, con compatibilidad provisional y sin bloquear M5. Véase [el registro de M4](docs/MILESTONE_4.md). Se conserva el sitio privado de pruebas. Gabriel aprobó el alcance general de M5 y autorizó únicamente M5.1, la base femenina neutral. Su revisión visual y aprobación expresa preceden a M5.2.
+
+## M5.1 — neutral femenino aprobado
+
+Gabriel González aprobó visualmente el [neutral femenino](docs/m5-1/INFORME.md) y confirmó que la auditoría técnica independiente del paquete fue satisfactoria. El GLB `models/body-female.glb` tiene SHA-256 `3f72e26e049afb984ff84baf6f0d510f177bc1eb4e43a12940bb6345d62e6fd2`, 13.380 vértices, 26.756 triángulos y cero morphs interactivos. Conserva los IDs e índices de M1. La opción `--female` de `tools/build-body.py` genera el neutral y su manifiesto en rutas propias. M5.2 queda pendiente de autorización expresa.

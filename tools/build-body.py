@@ -17,7 +17,9 @@ REV = 'a8bc2d54ff0ac92e78ff71431b1023eda42bf482'
 ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--source', type=Path)
+parser.add_argument('--female', action='store_true', help='Build the independent M5.1 female neutral.')
 args = parser.parse_args()
+sex = 'female' if args.female else 'male'
 sources = []
 
 
@@ -43,12 +45,15 @@ for line in read('makehuman/data/3dobjs/base.obj').splitlines():
         for i in range(1, len(face) - 1):
             faces.append([face[0], face[i], face[i + 1]])
 
-# Official adult male shape; average the three upstream ancestry components.
+# Official adult shape; average the three upstream ancestry components.
 # These are asset filenames, not choices exposed to users.
-for name, weight in [(f'{race}-male-young', 1 / 3) for race in ('african', 'asian', 'caucasian')] + [
-    ('universal-male-young-averagemuscle-averageweight', 1)
+for name, weight in [(f'{race}-{sex}-young', 1 / 3) for race in ('african', 'asian', 'caucasian')] + [
+    (f'universal-{sex}-young-averagemuscle-averageweight', 1)
 ]:
-    for line in read(f'makehuman/data/targets/macrodetails/{name}.target').splitlines():
+    target = read(f'makehuman/data/targets/macrodetails/{name}.target')
+    if args.female:
+        sources[-1]['weight'] = weight
+    for line in target.splitlines():
         if not line.strip() or line.lstrip().startswith('#'):
             continue
         i, x, y, z = line.split()
@@ -90,7 +95,7 @@ gltf = {
     'asset': {'version': '2.0', 'generator': 'GFIT CC0 body converter',
               'copyright': 'MakeHuman Team / CC0 1.0; see THIRD_PARTY_ASSETS.md'},
     'scene': 0, 'scenes': [{'nodes': [0]}], 'nodes': [{'mesh': 0, 'name': 'Body'}],
-    'meshes': [{'name': 'MakeHuman adult male — M1', 'primitives': [
+    'meshes': [{'name': 'MakeHuman adult female — M5.1' if args.female else 'MakeHuman adult male — M1', 'primitives': [
         {'attributes': {'POSITION': 0, 'NORMAL': 1}, 'indices': 2, 'material': 0}]}],
     'materials': [{'name': 'Neutral matte mannequin', 'pbrMetallicRoughness': {
         'baseColorFactor': [0.53, 0.55, 0.57, 1], 'metallicFactor': 0.05, 'roughnessFactor': 0.7}}],
@@ -108,10 +113,13 @@ binary += b'\0' * (-len(binary) % 4)
 glb = struct.pack('<III', 0x46546C67, 2, 28 + len(payload) + len(binary))
 glb += struct.pack('<II', len(payload), 0x4E4F534A) + payload
 glb += struct.pack('<II', len(binary), 0x004E4942) + binary
-(ROOT / 'models' / 'body-male.glb').write_bytes(glb)
+(ROOT / 'models' / f'body-{sex}.glb').write_bytes(glb)
 manifest = {'upstreamCommit': REV, 'sources': sources, 'vertexCount': len(ids),
             'triangleCount': len(indices)//3, 'bytes': len(glb), 'originalVertexIds': ids,
             'metersPerSourceUnit': 0.1, 'floorOffsetMeters': floor,
             'glbSha256': hashlib.sha256(glb).hexdigest()}
-(ROOT / 'models' / 'body-male.source.json').write_text(json.dumps(manifest, separators=(',', ':')) + '\n')
-print(f'Built body-male.glb: {len(ids)} vertices, {len(indices)//3} triangles, {len(glb):,} bytes')
+if args.female:
+    manifest['license'] = 'CC0-1.0'
+    manifest['composition'] = 'Young adult female, fixed neutral geometry, no runtime morphs.'
+(ROOT / 'models' / f'body-{sex}.source.json').write_text(json.dumps(manifest, separators=(',', ':')) + '\n')
+print(f'Built body-{sex}.glb: {len(ids)} vertices, {len(indices)//3} triangles, {len(glb):,} bytes')
