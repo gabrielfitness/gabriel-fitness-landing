@@ -1,0 +1,612 @@
+{
+  "inputRecoveryTolerance": 1e-12,
+  "ordersMatched": 121,
+  "distinct": 121,
+  "rows": [
+    {
+      "fat": 0,
+      "muscle": 0,
+      "positionHash": "b272442c798fd2d04e29f1bcdf5cea4e9fbce3a030035477739773db509c2f5c"
+    },
+    {
+      "fat": 0,
+      "muscle": 10,
+      "positionHash": "6b635cb0f35f55970acd8a7d139cab42cdef5a363dc62d98d3257d5a9e02ae69"
+    },
+    {
+      "fat": 0,
+      "muscle": 20,
+      "positionHash": "9a9440258c247c43e880bae3f8305a2b36d4fd38c1182c9e482cc42f47833b7e"
+    },
+    {
+      "fat": 0,
+      "muscle": 30,
+      "positionHash": "6e9ccdb85b382da1a4f554e23fdfbf02c27ba81ac3fdf9494394e693946cb37e"
+    },
+    {
+      "fat": 0,
+      "muscle": 40,
+      "positionHash": "86b224161f90a0d8e14d74132a7133d4fa9149c595305f7e174e1c90c3d0ef0b"
+    },
+    {
+      "fat": 0,
+      "muscle": 50,
+      "positionHash": "80ec93df2d160d2a96ba490084638f75c909aa31029a3aaf1add34c5d5d07965"
+    },
+    {
+      "fat": 0,
+      "muscle": 60,
+      "positionHash": "13d237dc88e82d956c6665385625c1ea674dd01f6ff8a7fe56e3eafe714f2305"
+    },
+    {
+      "fat": 0,
+      "muscle": 70,
+      "positionHash": "b9b5afd0e6074a6c1e5b8d0fc2dbdb2be737e665c362a1a945d352f013804dc1"
+    },
+    {
+      "fat": 0,
+      "muscle": 80,
+      "positionHash": "0111eb29174f308731aa0fd485a10da96fcd478272330409c3ddd1e19a15ac75"
+    },
+    {
+      "fat": 0,
+      "muscle": 90,
+      "positionHash": "cb346e283134aa46a76def679c9b1a49201d0098623fabaf17ca02cec2740f63"
+    },
+    {
+      "fat": 0,
+      "muscle": 100,
+      "positionHash": "b22c244f9d58b835afc98f760e3ff83ee43e25db4806b83a6a59c5179d1dc403"
+    },
+    {
+      "fat": 10,
+      "muscle": 0,
+      "positionHash": "0c040ec1fb2d5a5857a0b929124f2d793a4931fc14ff3cc1a11a9011b2a3ee35"
+    },
+    {
+      "fat": 10,
+      "muscle": 10,
+      "positionHash": "b02c4308b51c7735f327855116d294d6d20a449037e7a630c51524de41c9d354"
+    },
+    {
+      "fat": 10,
+      "muscle": 20,
+      "positionHash": "d6208f4f827be164e05afd016db0fc9afcb9c4e859fe27c6f119d247d42c5ba5"
+    },
+    {
+      "fat": 10,
+      "muscle": 30,
+      "positionHash": "68bf7a21691d92ba28767c485ae10cf150d9d7d8897ea0e58114f8a167259508"
+    },
+    {
+      "fat": 10,
+      "muscle": 40,
+      "positionHash": "d269735ac013b6377046be8c84545090c3cdd307194c71ce4b7f76bb9a59b573"
+    },
+    {
+      "fat": 10,
+      "muscle": 50,
+      "positionHash": "91e9eb29e18ce8c2382bc61638599d8cb8db61dbe85b008c01bfcb512979d731"
+    },
+    {
+      "fat": 10,
+      "muscle": 60,
+      "positionHash": "e41e44d4c8f4bf9bcb8503621d3df75406c086a4cd1bbb3e9808e7144846a552"
+    },
+    {
+      "fat": 10,
+      "muscle": 70,
+      "positionHash": "ba2ab8a939a449c99f7057aeb8e83449f25caae7dee7420721b257c729089e82"
+    },
+    {
+      "fat": 10,
+      "muscle": 80,
+      "positionHash": "83081cba9a88d41bee9621131aa85a2fa8f3512ddfdb7c5e0ab0954abdf4ab00"
+    },
+    {
+      "fat": 10,
+      "muscle": 90,
+      "positionHash": "57c53d9ccc728d912dee63181f4d23f91723e2d23387a1ac5089f79b400ba527"
+    },
+    {
+      "fat": 10,
+      "muscle": 100,
+      "positionHash": "9444db31967cf4bde4f6920bbc92a83df426192f27044612fdd9fdf19319a563"
+    },
+    {
+      "fat": 20,
+      "muscle": 0,
+      "positionHash": "513fa9bb8ed6e8bb33d7c64a17ff50cca6773ae7d064a6241a6f553c98824f69"
+    },
+    {
+      "fat": 20,
+      "muscle": 10,
+      "positionHash": "a3cc4d67010eb6747547717225d367551f3677434aade143d229ebae16bd69bb"
+    },
+    {
+      "fat": 20,
+      "muscle": 20,
+      "positionHash": "9b946d893916b504e86aae0ec84224d7109cc00999460f23e7f150f5acf8c91e"
+    },
+    {
+      "fat": 20,
+      "muscle": 30,
+      "positionHash": "dc8a788bb569db78582b39570df9beecd3ed68def90931c3be666b2c17705c8d"
+    },
+    {
+      "fat": 20,
+      "muscle": 40,
+      "positionHash": "aec1d5a0ba0569881dff526d774e98744e4966dfc2d3991220a674f5df26009e"
+    },
+    {
+      "fat": 20,
+      "muscle": 50,
+      "positionHash": "cc539dd75b22c9089ce2ba86a20830ea4ff96808e6e17a7a958c26efc0b5c16c"
+    },
+    {
+      "fat": 20,
+      "muscle": 60,
+      "positionHash": "f585100ffd9b39fc4e13dd74d41cb936295e016424c6af97c74d2340517b4aad"
+    },
+    {
+      "fat": 20,
+      "muscle": 70,
+      "positionHash": "864ffb34f74e09eb44646426726f0c5fbfb926fd9078ddb36c8513e76aa5ed21"
+    },
+    {
+      "fat": 20,
+      "muscle": 80,
+      "positionHash": "94e464c4d47c7e20d9df0a9c60fd6787c3f3e85c2b989e2ff21d5edb1249aba3"
+    },
+    {
+      "fat": 20,
+      "muscle": 90,
+      "positionHash": "4f29438ce05dd1b7c06c3a7f077972fc04df1000b395b2a66ababb6bc4bbe0fe"
+    },
+    {
+      "fat": 20,
+      "muscle": 100,
+      "positionHash": "f8e05e2600ca3d904309b1910475c3ec080f9acf4d00223fc62f17ab83f78b96"
+    },
+    {
+      "fat": 30,
+      "muscle": 0,
+      "positionHash": "6906a36b16d80983b020748e5b21b99049ce6f1c3f542621c3b9f047721176f5"
+    },
+    {
+      "fat": 30,
+      "muscle": 10,
+      "positionHash": "65b27222907bfad1608988cf5d49ff4b153af9a7f9568850f6e96ec7193253bc"
+    },
+    {
+      "fat": 30,
+      "muscle": 20,
+      "positionHash": "2d6ebe9b2179638c3acd028129c1ec3434822cb63b1b59a8dfb74aff4dd89fa6"
+    },
+    {
+      "fat": 30,
+      "muscle": 30,
+      "positionHash": "4b1fc41eca80eecca3361fbca7aaa0d2eecabb2e51bb70e33cb6c40844fc531d"
+    },
+    {
+      "fat": 30,
+      "muscle": 40,
+      "positionHash": "1ed8dedbb9ae0d0fa530a4f06fabf4c643b9f1d464e4e7244d111deda9dd12d4"
+    },
+    {
+      "fat": 30,
+      "muscle": 50,
+      "positionHash": "8e6d8ac2e2500eb5d39d4f9f857596d0300d16543ad018998740cf11ec77950d"
+    },
+    {
+      "fat": 30,
+      "muscle": 60,
+      "positionHash": "5ef7fdb0779e8ebda06d886370a27c25ce3d1677bc7583fb648ddbb06214d096"
+    },
+    {
+      "fat": 30,
+      "muscle": 70,
+      "positionHash": "f5338e70d0e922d2c283dcf1ddae6fbf10bc7eb895fbb68cc81138fff19ae4de"
+    },
+    {
+      "fat": 30,
+      "muscle": 80,
+      "positionHash": "0ba5d06524594904ca8348100e169f8f2999919e5a249f466f8727ddc3d7ef60"
+    },
+    {
+      "fat": 30,
+      "muscle": 90,
+      "positionHash": "2652e0a44d2c90f0092ea67d0b7826ab09f8683808cd6c7e7084a01d2b916676"
+    },
+    {
+      "fat": 30,
+      "muscle": 100,
+      "positionHash": "215ee4bdcfc5967a09c42d1bff6b37d3cd8a2486394b3d8471c905fc632b679f"
+    },
+    {
+      "fat": 40,
+      "muscle": 0,
+      "positionHash": "83a2ab9bd83c71b8148d4d70a0aba3167c996556c6cd6222844bdb9b4984fcf5"
+    },
+    {
+      "fat": 40,
+      "muscle": 10,
+      "positionHash": "e668c69e33442eba2d568aa86f8e6e7a4620e8e6b719b8c01375d939c7e23359"
+    },
+    {
+      "fat": 40,
+      "muscle": 20,
+      "positionHash": "89dec799814d95a861ec49b8e1cfd4a76da63e107cb855aef77d6ad977b1512a"
+    },
+    {
+      "fat": 40,
+      "muscle": 30,
+      "positionHash": "ce299a139bb172aa1d95c5a41f272e86fd28f337b622360d7afbee99f8ade67d"
+    },
+    {
+      "fat": 40,
+      "muscle": 40,
+      "positionHash": "1dc33c89f0be98f3298aff905b203808f25903ccca6bf9403d070f1d30f7d703"
+    },
+    {
+      "fat": 40,
+      "muscle": 50,
+      "positionHash": "d21c1b0f83fefca86da7572ab2626438882bc1932deab98484c37ccfc5831df1"
+    },
+    {
+      "fat": 40,
+      "muscle": 60,
+      "positionHash": "feea10b814b7d2bb1af3e188a3ec92e382b2edc3a3b72507b82f083695bc8d8e"
+    },
+    {
+      "fat": 40,
+      "muscle": 70,
+      "positionHash": "1edbc16344a7d47c4218b84a81c1b5f84a8dd569a82f6e5f5e02bbdda90a0071"
+    },
+    {
+      "fat": 40,
+      "muscle": 80,
+      "positionHash": "6598de483c16838151a89f9a6b2265165f181aee6cadaf37a87c01d7b5919c37"
+    },
+    {
+      "fat": 40,
+      "muscle": 90,
+      "positionHash": "8c5da3096c67e114a60c0d09d78e1d8c72b3008205763408810fe63f70d95cda"
+    },
+    {
+      "fat": 40,
+      "muscle": 100,
+      "positionHash": "f9a4cb06ec2ccb911086e0fab519275f502d9fe383a001e3e56f544b419ff1c0"
+    },
+    {
+      "fat": 50,
+      "muscle": 0,
+      "positionHash": "31e5ea18b98a56c494d52e204eccd80d169fc87778ba4eae96433c8ceb247ca4"
+    },
+    {
+      "fat": 50,
+      "muscle": 10,
+      "positionHash": "3efae361dbd28e604d37a0708d299d2b3022b727f74fe369eab6ac46bd97e90a"
+    },
+    {
+      "fat": 50,
+      "muscle": 20,
+      "positionHash": "2bbcc4c05fedce9967368734e80f41d3d5e9803d892eb373f248c6e5f85cac74"
+    },
+    {
+      "fat": 50,
+      "muscle": 30,
+      "positionHash": "997b01833273c1f7c179bfc028607549212f83ad3caf5a304b34fd226d0e694a"
+    },
+    {
+      "fat": 50,
+      "muscle": 40,
+      "positionHash": "eeed8ebd25dcd5bf691ee37e30f2cb171477fd2a01b9346a4c952c5197fdaf5c"
+    },
+    {
+      "fat": 50,
+      "muscle": 50,
+      "positionHash": "33702431306ed076312b3ab8f750e239c9f042a72735ba1a36a54ff1a187008a"
+    },
+    {
+      "fat": 50,
+      "muscle": 60,
+      "positionHash": "4df2770f3fa8c451b7770b7142b720b1469dcc51d1b5ac3f03b3600dae488dfe"
+    },
+    {
+      "fat": 50,
+      "muscle": 70,
+      "positionHash": "a04061c3a0e7dba113e9d11e0692a18ae158ee1f21f1db649aad2e1f74f2a572"
+    },
+    {
+      "fat": 50,
+      "muscle": 80,
+      "positionHash": "05bbf162879ec26f8efc864d0d6684257847b465d268616bbbb7f601af8e0785"
+    },
+    {
+      "fat": 50,
+      "muscle": 90,
+      "positionHash": "ab18665ba2f2702a67907766bc4d1f0a8999e3c4ba725fa827350d129ac1a06c"
+    },
+    {
+      "fat": 50,
+      "muscle": 100,
+      "positionHash": "b235049ac22e718e1acb89e76be61cbaf76e44c95b3355623a6b946bf364925d"
+    },
+    {
+      "fat": 60,
+      "muscle": 0,
+      "positionHash": "aa31e485c5123e83ac20caa855398d41eefa4725595c27a19fdd69a58fafac7d"
+    },
+    {
+      "fat": 60,
+      "muscle": 10,
+      "positionHash": "1b67f1d9bad7a89138801699e2f657e670ca47d6fbc7dd9d41999a16ab0e5c54"
+    },
+    {
+      "fat": 60,
+      "muscle": 20,
+      "positionHash": "07dee3abdac27648588eb31d946939914bdd29442afc43e07873ca163cb68665"
+    },
+    {
+      "fat": 60,
+      "muscle": 30,
+      "positionHash": "7445650c828619635c0d3bc12d77fa7cd1ba11cb23a6607099a89c81a4dbbfa8"
+    },
+    {
+      "fat": 60,
+      "muscle": 40,
+      "positionHash": "f993255edf851b085f1ec91db3512998db374dee8a9b8b39b4fa3dc2f8a066f0"
+    },
+    {
+      "fat": 60,
+      "muscle": 50,
+      "positionHash": "a6e8fbd6140c88841cb239e7728c90b16725417235bd5181e91703a2f22465ec"
+    },
+    {
+      "fat": 60,
+      "muscle": 60,
+      "positionHash": "3a811fec2618dd6895c0098a39defc7e8f53e66e36d31665461f1869cb836220"
+    },
+    {
+      "fat": 60,
+      "muscle": 70,
+      "positionHash": "d7a52538326843e02aa30e5cb6abad9d35a28e4abaacb5582f0b73f05fd62dd8"
+    },
+    {
+      "fat": 60,
+      "muscle": 80,
+      "positionHash": "6f935909cbda15a82e5e7c6ee2cfc51324e73dbe3c0d1d58c14dc7ed21a2b1ae"
+    },
+    {
+      "fat": 60,
+      "muscle": 90,
+      "positionHash": "3b28e48df2120e8f7f7744a02b797714629db8a19d168d7e2ce8d041035fd319"
+    },
+    {
+      "fat": 60,
+      "muscle": 100,
+      "positionHash": "794c45edf7b3684f3be9e53b511c03f3352cb92ecbff1bbfc229bd2bc7b8c5ae"
+    },
+    {
+      "fat": 70,
+      "muscle": 0,
+      "positionHash": "6dc65a9917548d5c8e13b1d099227d5b825e2f10173aeb93f130121706b94b5f"
+    },
+    {
+      "fat": 70,
+      "muscle": 10,
+      "positionHash": "380716ed63f144da956b5b77e6c14284636fec2d21eafdebdf8483228b9f3b33"
+    },
+    {
+      "fat": 70,
+      "muscle": 20,
+      "positionHash": "66af67c87245dd133042e25dbec48080c991c877ecf0efb2ad2b5ded590def0a"
+    },
+    {
+      "fat": 70,
+      "muscle": 30,
+      "positionHash": "9d565c502c6a3712c84abab94744c1ab8c851262ce084a2c926416c76d261603"
+    },
+    {
+      "fat": 70,
+      "muscle": 40,
+      "positionHash": "a2e95fbf91d94ad55b0a2f071c29e95540e26cfd8293cde09ce640a068dbfcbb"
+    },
+    {
+      "fat": 70,
+      "muscle": 50,
+      "positionHash": "a56df1ed3cbb7871d8b489d07766cb912bfc26b12734af11e7f5863c5980d325"
+    },
+    {
+      "fat": 70,
+      "muscle": 60,
+      "positionHash": "e8be29927cb23b40cb94fc09310240bbb6ff9eb0b5f217d844248a134719fd5c"
+    },
+    {
+      "fat": 70,
+      "muscle": 70,
+      "positionHash": "8dbe0346b78135aca3e221bd6bbc8cb4fc496a656ced340b6fe467c2f4a8e439"
+    },
+    {
+      "fat": 70,
+      "muscle": 80,
+      "positionHash": "9bbade9d84c21908413b50c95d9bd544de895dc2a5f708c4b23cb8ad2646c304"
+    },
+    {
+      "fat": 70,
+      "muscle": 90,
+      "positionHash": "7279b78009a0dca18d4ab2e44e072e84484680e4e23c6109a0aee08de50dac50"
+    },
+    {
+      "fat": 70,
+      "muscle": 100,
+      "positionHash": "23388b14f393b57339456b531315bbebfc4f018fceaeb94d269ff9b719f4e44b"
+    },
+    {
+      "fat": 80,
+      "muscle": 0,
+      "positionHash": "161c93b7ee849ad118a72cc64ac4a77c6b640cf9caab24e1c4ba4a234aeea42b"
+    },
+    {
+      "fat": 80,
+      "muscle": 10,
+      "positionHash": "97d98d1059e122d40644e788b273506ab9ca82c2a618f58ba419fd065a6668f3"
+    },
+    {
+      "fat": 80,
+      "muscle": 20,
+      "positionHash": "a2d05c3efe8c415ad50eb84cfa97f99423ffc29e1e55d2159b49e3b5b87a4f5e"
+    },
+    {
+      "fat": 80,
+      "muscle": 30,
+      "positionHash": "b06cbdc813346f165f3e294df2c551ccee7581d75ec3edeb516a303830a60295"
+    },
+    {
+      "fat": 80,
+      "muscle": 40,
+      "positionHash": "520319b4a75c392101a2e3ad4131a3a8d66e08ee6d53e258ea06b99603375af5"
+    },
+    {
+      "fat": 80,
+      "muscle": 50,
+      "positionHash": "53187cb3f47aa0ae106b11105a9f94b79ff2801d71eaaed26c77bff232444865"
+    },
+    {
+      "fat": 80,
+      "muscle": 60,
+      "positionHash": "297fc9e96dce039223ba263fdf24662c89c8ec14e6f3a7c44ec3150266a338d2"
+    },
+    {
+      "fat": 80,
+      "muscle": 70,
+      "positionHash": "8ee593477b0359781767dfef201357703d914a65dfc841c7f48122a43870a87d"
+    },
+    {
+      "fat": 80,
+      "muscle": 80,
+      "positionHash": "1ea218668be6865982db8e37d4b7511012b62d1838f93f08de4b0e858f8a63e6"
+    },
+    {
+      "fat": 80,
+      "muscle": 90,
+      "positionHash": "ba48033a0b06dfe864be2cb02224b08d8e72cdaf882032dde5c985df13bdb06e"
+    },
+    {
+      "fat": 80,
+      "muscle": 100,
+      "positionHash": "d06820c4bdef6fc1dd7c6cef1a6c5a63bd5ddb6141334db26310a4dc0ecfb727"
+    },
+    {
+      "fat": 90,
+      "muscle": 0,
+      "positionHash": "c1400f53f748278e7dbeeacd98a014861347b8b434a6583b6ef04eda7f381c06"
+    },
+    {
+      "fat": 90,
+      "muscle": 10,
+      "positionHash": "23acffde6d05068fa69700a52fd0501135483269ad24d6e7a90ef093a76d216f"
+    },
+    {
+      "fat": 90,
+      "muscle": 20,
+      "positionHash": "0a044020b0ae35782db21e341933c9174f18c7837b48ebf58f544b4d604725ee"
+    },
+    {
+      "fat": 90,
+      "muscle": 30,
+      "positionHash": "2ec1859fa19a0adb04150dbb70a94bdc5480aaf8660f3e8286aca8b5a4469e9e"
+    },
+    {
+      "fat": 90,
+      "muscle": 40,
+      "positionHash": "82fc900e86dd84bda7e486b0075deb3ee3e817f0c9f62705e9af02dbe9a8a553"
+    },
+    {
+      "fat": 90,
+      "muscle": 50,
+      "positionHash": "a2ccb752c151062f95cb427391276aa0535845c6b4a8f75aaf56ff35eace0182"
+    },
+    {
+      "fat": 90,
+      "muscle": 60,
+      "positionHash": "0e2c59155f0fbbd77688144f10b671ef392aa05c8fad60a862d471d0be277ea2"
+    },
+    {
+      "fat": 90,
+      "muscle": 70,
+      "positionHash": "3462f4279bbd4062dbf178d84a9d679488b90dbaa49e00d7c8f920a67e3b47cd"
+    },
+    {
+      "fat": 90,
+      "muscle": 80,
+      "positionHash": "9f908d425191e41a60edc400755f16d508b850355f1e9ace58b3d89dd11c0c07"
+    },
+    {
+      "fat": 90,
+      "muscle": 90,
+      "positionHash": "750a8a711c353636589384ac2f655b5dac77805b0361355d9650bd4e1b6435ff"
+    },
+    {
+      "fat": 90,
+      "muscle": 100,
+      "positionHash": "1bea715f72c5852c84a64da65f2492a96123763a40bf062537948b20325ac431"
+    },
+    {
+      "fat": 100,
+      "muscle": 0,
+      "positionHash": "1e2343e9ce7cb764c8e8843183f635ae7b545edb8e05adde008210c0e496545e"
+    },
+    {
+      "fat": 100,
+      "muscle": 10,
+      "positionHash": "d906dee7e2a69e622684a1ee0c50101bd6e64beb8f87a5f6100b89db86d5514c"
+    },
+    {
+      "fat": 100,
+      "muscle": 20,
+      "positionHash": "a09a88edd29109aeabcb28740c68553e28c395e62305d5ed9de81c5d5030d057"
+    },
+    {
+      "fat": 100,
+      "muscle": 30,
+      "positionHash": "95dd46ca8d0c2602146331621b6e75205e1812cfad0f2d3d0aa70724fa9ce5ef"
+    },
+    {
+      "fat": 100,
+      "muscle": 40,
+      "positionHash": "c21887170af414c89834aab0cb1e0fdd1961bf786cbf00538dbe52875d846290"
+    },
+    {
+      "fat": 100,
+      "muscle": 50,
+      "positionHash": "46e8989af4bef088e4fa2c4e4c4850b3ef79fcdd2bdded4532fb6faaddf20c17"
+    },
+    {
+      "fat": 100,
+      "muscle": 60,
+      "positionHash": "a522f68715f483b6025e1bfcef888f8d728996e37f8a9b57a6ffbd5ac80a1d08"
+    },
+    {
+      "fat": 100,
+      "muscle": 70,
+      "positionHash": "0d73f6cc0a57c49fd9fb9e70ab919805b49f8fb6cd70c0aa2ae3a3929137bf03"
+    },
+    {
+      "fat": 100,
+      "muscle": 80,
+      "positionHash": "6bc97f0b756d6e3d3729b976c2063826db2adc60d202e1db2cb2cbae30ddd2b7"
+    },
+    {
+      "fat": 100,
+      "muscle": 90,
+      "positionHash": "addc658b2e4921553802c7198491b9cbf648305c0903dfc2adeaec264fa4cc9e"
+    },
+    {
+      "fat": 100,
+      "muscle": 100,
+      "positionHash": "cafea37b0077d06bdedd90a4c92d663df8731d3a2eb0bee830685974d4c61cbb"
+    }
+  ]
+}

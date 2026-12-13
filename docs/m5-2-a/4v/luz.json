@@ -1,0 +1,1212 @@
+[
+  {
+    "g": 0,
+    "m": 0,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.17444724824556843,
+    "minCandidate": 0.16002705711356058,
+    "angleMax": 3.784005259558754,
+    "maxDiffuseDelta": 0.06147301430789394
+  },
+  {
+    "g": 0,
+    "m": 10,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.15988433685205825,
+    "minCandidate": 0.14852083073340988,
+    "angleMax": 3.2788862666534495,
+    "maxDiffuseDelta": 0.05436719236379971
+  },
+  {
+    "g": 0,
+    "m": 20,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.14552824180798266,
+    "minCandidate": 0.13718242384034465,
+    "angleMax": 2.6980918067119517,
+    "maxDiffuseDelta": 0.045105076111513265
+  },
+  {
+    "g": 0,
+    "m": 30,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.13147478340991034,
+    "minCandidate": 0.1260699142160483,
+    "angleMax": 1.9778683309585787,
+    "maxDiffuseDelta": 0.02555228531494884
+  },
+  {
+    "g": 0,
+    "m": 40,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.11785491599300554,
+    "minCandidate": 0.1152595393513915,
+    "angleMax": 1.0880600699291523,
+    "maxDiffuseDelta": 0.014494955830425149
+  },
+  {
+    "g": 0,
+    "m": 50,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.1048534842002116,
+    "minCandidate": 0.1048534842002116,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 0,
+    "m": 60,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485344969952323,
+    "minCandidate": 0.10485344969952323,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 0,
+    "m": 70,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485341564808923,
+    "minCandidate": 0.10485341564808923,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 0,
+    "m": 80,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.104853373980519,
+    "minCandidate": 0.104853373980519,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 0,
+    "m": 90,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485332722357642,
+    "minCandidate": 0.10485332722357642,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 0,
+    "m": 100,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.104853308708794,
+    "minCandidate": 0.104853308708794,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 10,
+    "m": 0,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.15988433685205825,
+    "minCandidate": 0.14852083073340988,
+    "angleMax": 3.2788862666534495,
+    "maxDiffuseDelta": 0.05436719236379971
+  },
+  {
+    "g": 10,
+    "m": 10,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.14837877322530116,
+    "minCandidate": 0.13943415998936912,
+    "angleMax": 2.8244655558074188,
+    "maxDiffuseDelta": 0.047152550087589444
+  },
+  {
+    "g": 10,
+    "m": 20,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.13705252917762023,
+    "minCandidate": 0.13048351973561262,
+    "angleMax": 2.2845921015646287,
+    "maxDiffuseDelta": 0.03274262144022861
+  },
+  {
+    "g": 10,
+    "m": 30,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.12596603842790102,
+    "minCandidate": 0.12170459299132012,
+    "angleMax": 1.6439922764159216,
+    "maxDiffuseDelta": 0.021232299904596866
+  },
+  {
+    "g": 10,
+    "m": 40,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.11519817668353485,
+    "minCandidate": 0.11314232031062847,
+    "angleMax": 0.8871258928119988,
+    "maxDiffuseDelta": 0.012053455366307642
+  },
+  {
+    "g": 10,
+    "m": 50,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485368540126613,
+    "minCandidate": 0.10485368540126613,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 10,
+    "m": 60,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485361619186773,
+    "minCandidate": 0.10485361619186773,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 10,
+    "m": 70,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485355109276938,
+    "minCandidate": 0.10485355109276938,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 10,
+    "m": 80,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485348531620847,
+    "minCandidate": 0.10485348531620847,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 10,
+    "m": 90,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485338292631265,
+    "minCandidate": 0.10485338292631265,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 10,
+    "m": 100,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485332722357642,
+    "minCandidate": 0.10485332722357642,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 20,
+    "m": 0,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.14552824180798266,
+    "minCandidate": 0.13718242384034465,
+    "angleMax": 2.6980918067119517,
+    "maxDiffuseDelta": 0.045105076111513265
+  },
+  {
+    "g": 20,
+    "m": 10,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.13705252917762023,
+    "minCandidate": 0.13048351973561262,
+    "angleMax": 2.2845921015646287,
+    "maxDiffuseDelta": 0.03274262144022861
+  },
+  {
+    "g": 20,
+    "m": 20,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.12871130050942262,
+    "minCandidate": 0.12388099419836775,
+    "angleMax": 1.814446154661778,
+    "maxDiffuseDelta": 0.02343716906885565
+  },
+  {
+    "g": 20,
+    "m": 30,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.12053656809963102,
+    "minCandidate": 0.11739325522352742,
+    "angleMax": 1.2810301930017294,
+    "maxDiffuseDelta": 0.01674282330775262
+  },
+  {
+    "g": 20,
+    "m": 40,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.11256771294057517,
+    "minCandidate": 0.11104210966558052,
+    "angleMax": 0.6780324669375339,
+    "maxDiffuseDelta": 0.009401716619690886
+  },
+  {
+    "g": 20,
+    "m": 50,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485387753085751,
+    "minCandidate": 0.10485387753085751,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 20,
+    "m": 60,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485377361269696,
+    "minCandidate": 0.10485377361269696,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 20,
+    "m": 70,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485369472977812,
+    "minCandidate": 0.10485369472977812,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 20,
+    "m": 80,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.1048535692099157,
+    "minCandidate": 0.1048535692099157,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 20,
+    "m": 90,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485348531620847,
+    "minCandidate": 0.10485348531620847,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 20,
+    "m": 100,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.104853373980519,
+    "minCandidate": 0.104853373980519,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 30,
+    "m": 0,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.13147478340991034,
+    "minCandidate": 0.1260699142160483,
+    "angleMax": 1.9778683309585787,
+    "maxDiffuseDelta": 0.02555228531494884
+  },
+  {
+    "g": 30,
+    "m": 10,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.12596603842790102,
+    "minCandidate": 0.12170459299132012,
+    "angleMax": 1.6439922764159216,
+    "maxDiffuseDelta": 0.021232299904596866
+  },
+  {
+    "g": 30,
+    "m": 20,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.12053656809963102,
+    "minCandidate": 0.11739325522352742,
+    "angleMax": 1.2810301930017294,
+    "maxDiffuseDelta": 0.01674282330775262
+  },
+  {
+    "g": 30,
+    "m": 30,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.11519840277031966,
+    "minCandidate": 0.11314254444582797,
+    "angleMax": 0.8871242586376151,
+    "maxDiffuseDelta": 0.012053410440425127
+  },
+  {
+    "g": 30,
+    "m": 40,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10996549762397931,
+    "minCandidate": 0.10895997129011425,
+    "angleMax": 0.4605887734351473,
+    "maxDiffuseDelta": 0.0065217879275928925
+  },
+  {
+    "g": 30,
+    "m": 50,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485407662920973,
+    "minCandidate": 0.10485407662920973,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 30,
+    "m": 60,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485395163401544,
+    "minCandidate": 0.10485395163401544,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 30,
+    "m": 70,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485383192763023,
+    "minCandidate": 0.10485383192763023,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 30,
+    "m": 80,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485369472977812,
+    "minCandidate": 0.10485369472977812,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 30,
+    "m": 90,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485355109276938,
+    "minCandidate": 0.10485355109276938,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 30,
+    "m": 100,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485341564808923,
+    "minCandidate": 0.10485341564808923,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 40,
+    "m": 0,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.11785491599300554,
+    "minCandidate": 0.1152595393513915,
+    "angleMax": 1.0880600699291523,
+    "maxDiffuseDelta": 0.014494955830425149
+  },
+  {
+    "g": 40,
+    "m": 10,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.11519817668353485,
+    "minCandidate": 0.11314232031062847,
+    "angleMax": 0.8871258928119988,
+    "maxDiffuseDelta": 0.012053455366307642
+  },
+  {
+    "g": 40,
+    "m": 20,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.11256771294057517,
+    "minCandidate": 0.11104210966558052,
+    "angleMax": 0.6780324669375339,
+    "maxDiffuseDelta": 0.009401716619690886
+  },
+  {
+    "g": 40,
+    "m": 30,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10996549762397931,
+    "minCandidate": 0.10895997129011425,
+    "angleMax": 0.4605887734351473,
+    "maxDiffuseDelta": 0.0065217879275928925
+  },
+  {
+    "g": 40,
+    "m": 40,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10739359657719583,
+    "minCandidate": 0.10689697188868078,
+    "angleMax": 0.23462609196969803,
+    "maxDiffuseDelta": 0.0033946089923977407
+  },
+  {
+    "g": 40,
+    "m": 50,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.1048542816139897,
+    "minCandidate": 0.1048542816139897,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 40,
+    "m": 60,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485412353815272,
+    "minCandidate": 0.10485412353815272,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 40,
+    "m": 70,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485395163401544,
+    "minCandidate": 0.10485395163401544,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 40,
+    "m": 80,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485377361269696,
+    "minCandidate": 0.10485377361269696,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 40,
+    "m": 90,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485361619186773,
+    "minCandidate": 0.10485361619186773,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 40,
+    "m": 100,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485344969952323,
+    "minCandidate": 0.10485344969952323,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 50,
+    "m": 0,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.1048534842002116,
+    "minCandidate": 0.1048534842002116,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 50,
+    "m": 10,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485368540126613,
+    "minCandidate": 0.10485368540126613,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 50,
+    "m": 20,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485387753085751,
+    "minCandidate": 0.10485387753085751,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 50,
+    "m": 30,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485407662920973,
+    "minCandidate": 0.10485407662920973,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 50,
+    "m": 40,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.1048542816139897,
+    "minCandidate": 0.1048542816139897,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 50,
+    "m": 50,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485446996127397,
+    "minCandidate": 0.10485446996127397,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 50,
+    "m": 60,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.1048542816139897,
+    "minCandidate": 0.1048542816139897,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 50,
+    "m": 70,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485407662920973,
+    "minCandidate": 0.10485407662920973,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 50,
+    "m": 80,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485387753085751,
+    "minCandidate": 0.10485387753085751,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 50,
+    "m": 90,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485368540126613,
+    "minCandidate": 0.10485368540126613,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 50,
+    "m": 100,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.1048534842002116,
+    "minCandidate": 0.1048534842002116,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 60,
+    "m": 0,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485344969952323,
+    "minCandidate": 0.10485344969952323,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 60,
+    "m": 10,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485361619186773,
+    "minCandidate": 0.10485361619186773,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 60,
+    "m": 20,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485377361269696,
+    "minCandidate": 0.10485377361269696,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 60,
+    "m": 30,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485395163401544,
+    "minCandidate": 0.10485395163401544,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 60,
+    "m": 40,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485412353815272,
+    "minCandidate": 0.10485412353815272,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 60,
+    "m": 50,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.1048542816139897,
+    "minCandidate": 0.1048542816139897,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 60,
+    "m": 60,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485412353815272,
+    "minCandidate": 0.10485412353815272,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 60,
+    "m": 70,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485395163401544,
+    "minCandidate": 0.10485395163401544,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 60,
+    "m": 80,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485377361269696,
+    "minCandidate": 0.10485377361269696,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 60,
+    "m": 90,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485361619186773,
+    "minCandidate": 0.10485361619186773,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 60,
+    "m": 100,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485344969952323,
+    "minCandidate": 0.10485344969952323,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 70,
+    "m": 0,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485341564808923,
+    "minCandidate": 0.10485341564808923,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 70,
+    "m": 10,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485355109276938,
+    "minCandidate": 0.10485355109276938,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 70,
+    "m": 20,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485369472977812,
+    "minCandidate": 0.10485369472977812,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 70,
+    "m": 30,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485383192763023,
+    "minCandidate": 0.10485383192763023,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 70,
+    "m": 40,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485395163401544,
+    "minCandidate": 0.10485395163401544,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 70,
+    "m": 50,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485407662920973,
+    "minCandidate": 0.10485407662920973,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 70,
+    "m": 60,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485395163401544,
+    "minCandidate": 0.10485395163401544,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 70,
+    "m": 70,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485383192763023,
+    "minCandidate": 0.10485383192763023,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 70,
+    "m": 80,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485369472977812,
+    "minCandidate": 0.10485369472977812,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 70,
+    "m": 90,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485355109276938,
+    "minCandidate": 0.10485355109276938,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 70,
+    "m": 100,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485341564808923,
+    "minCandidate": 0.10485341564808923,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 80,
+    "m": 0,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.104853373980519,
+    "minCandidate": 0.104853373980519,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 80,
+    "m": 10,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485348531620847,
+    "minCandidate": 0.10485348531620847,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 80,
+    "m": 20,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.1048535692099157,
+    "minCandidate": 0.1048535692099157,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 80,
+    "m": 30,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485369472977812,
+    "minCandidate": 0.10485369472977812,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 80,
+    "m": 40,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485377361269696,
+    "minCandidate": 0.10485377361269696,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 80,
+    "m": 50,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485387753085751,
+    "minCandidate": 0.10485387753085751,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 80,
+    "m": 60,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485377361269696,
+    "minCandidate": 0.10485377361269696,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 80,
+    "m": 70,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485369472977812,
+    "minCandidate": 0.10485369472977812,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 80,
+    "m": 80,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.1048535692099157,
+    "minCandidate": 0.1048535692099157,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 80,
+    "m": 90,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485348531620847,
+    "minCandidate": 0.10485348531620847,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 80,
+    "m": 100,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.104853373980519,
+    "minCandidate": 0.104853373980519,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 90,
+    "m": 0,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485332722357642,
+    "minCandidate": 0.10485332722357642,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 90,
+    "m": 10,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485338292631265,
+    "minCandidate": 0.10485338292631265,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 90,
+    "m": 20,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485348531620847,
+    "minCandidate": 0.10485348531620847,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 90,
+    "m": 30,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485355109276938,
+    "minCandidate": 0.10485355109276938,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 90,
+    "m": 40,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485361619186773,
+    "minCandidate": 0.10485361619186773,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 90,
+    "m": 50,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485368540126613,
+    "minCandidate": 0.10485368540126613,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 90,
+    "m": 60,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485361619186773,
+    "minCandidate": 0.10485361619186773,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 90,
+    "m": 70,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485355109276938,
+    "minCandidate": 0.10485355109276938,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 90,
+    "m": 80,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485348531620847,
+    "minCandidate": 0.10485348531620847,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 90,
+    "m": 90,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485338292631265,
+    "minCandidate": 0.10485338292631265,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 90,
+    "m": 100,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485332722357642,
+    "minCandidate": 0.10485332722357642,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 100,
+    "m": 0,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.104853308708794,
+    "minCandidate": 0.104853308708794,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 100,
+    "m": 10,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485332722357642,
+    "minCandidate": 0.10485332722357642,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 100,
+    "m": 20,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.104853373980519,
+    "minCandidate": 0.104853373980519,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 100,
+    "m": 30,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485341564808923,
+    "minCandidate": 0.10485341564808923,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 100,
+    "m": 40,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485344969952323,
+    "minCandidate": 0.10485344969952323,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 100,
+    "m": 50,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.1048534842002116,
+    "minCandidate": 0.1048534842002116,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 100,
+    "m": 60,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485344969952323,
+    "minCandidate": 0.10485344969952323,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 100,
+    "m": 70,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485341564808923,
+    "minCandidate": 0.10485341564808923,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 100,
+    "m": 80,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.104853373980519,
+    "minCandidate": 0.104853373980519,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 100,
+    "m": 90,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.10485332722357642,
+    "minCandidate": 0.10485332722357642,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  },
+  {
+    "g": 100,
+    "m": 100,
+    "faces": 98,
+    "points": 22638,
+    "minOriginal": 0.104853308708794,
+    "minCandidate": 0.104853308708794,
+    "angleMax": 1.7075472925031877e-06,
+    "maxDiffuseDelta": 0.0
+  }
+]
