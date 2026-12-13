@@ -141,3 +141,7 @@ Gabriel González aprobó M4 para continuar la V1. En su iPhone 17 Pro Max con i
 ## M5.1 — neutral femenino aprobado
 
 Gabriel González aprobó visualmente el [neutral femenino](docs/m5-1/INFORME.md) y confirmó que la auditoría técnica independiente del paquete fue satisfactoria. El GLB `models/body-female.glb` tiene SHA-256 `3f72e26e049afb984ff84baf6f0d510f177bc1eb4e43a12940bb6345d62e6fd2`, 13.380 vértices, 26.756 triángulos y cero morphs interactivos. Conserva los IDs e índices de M1. La opción `--female` de `tools/build-body.py` genera el neutral y su manifiesto en rutas propias. M5.2 queda pendiente de autorización expresa.
+
+## M5.2-B — hombros femeninos aprobados
+
+Tras M5.2-A y su ajuste 4V, Gabriel González aprobó visualmente la reducción 0,75 y el aumento 0,875. El [modelo A/B](models/body-female-shoulders.glb) incorpora las amplitudes en sus deltas. Usar el control 0–100 con centro 50, sin volver a multiplicar los pesos por las amplitudes. Los ocho morphs globales permanecen intactos. El [informe de cierre](docs/m5-2-b/INFORME.md) distingue la validación conjunta ejecutada en Work de la auditoría independiente. M5.2-D y M5.3 siguen pendientes de autorización. La interfaz actual y el sitio privado de M4 permanecen sin cambios.

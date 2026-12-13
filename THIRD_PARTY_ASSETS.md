@@ -58,3 +58,7 @@ Output: `models/body-male-shoulders.glb`. Modifications: combine authored left/r
 ## M5.1 — adult female neutral
 
 The [female source manifest](models/body-female.source.json) records the MakeHuman Team CC0 1.0 assets from revision `a8bc2d54ff0ac92e78ff71431b1023eda42bf482`, source URLs, SHA-256 values, weights and original vertex IDs. The converter uses the same body faces and triangulation as M1. It applies equal weights to the three female young-adult components. The average-muscle/average-weight asset contains no offsets. The resulting fixed mesh uses meters, ground alignment, smooth normals and the M1 matte material. See the [license](models/licenses/MAKEHUMAN-CC0.md) and [M5.1 report](docs/m5-1/INFORME.md).
+
+## M5.2-B — female shoulders
+
+The four original [MakeHuman shoulder targets](tools/shoulder-cc0/sources.json) are distributed under [CC0 1.0](models/licenses/MAKEHUMAN-CC0.md). Their source paths, pinned revision and SHA-256 digests match the M4 inputs. The [female build manifest](models/body-female-shoulders.source.json) records the GFIT amplitudes, derived normal support and output digest. The original file headers and bytes are retained.

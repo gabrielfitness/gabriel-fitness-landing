@@ -1,0 +1,2 @@
+# Preserve upstream CC0 bytes, including spaces in the original header comments.
+*.target -text whitespace=-blank-at-eol

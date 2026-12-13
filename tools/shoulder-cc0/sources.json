@@ -1,0 +1,26 @@
+{
+  "commit": "a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+  "license": "CC0-1.0",
+  "sources": [
+    {
+      "path": "makehuman/data/targets/armslegs/l-upperarm-shoulder-muscle-decr.target",
+      "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data/targets/armslegs/l-upperarm-shoulder-muscle-decr.target",
+      "sha256": "b78c40015e3e623294f6e4a00a176557ddd31e4424e46c1ed817b48711301b5f"
+    },
+    {
+      "path": "makehuman/data/targets/armslegs/r-upperarm-shoulder-muscle-decr.target",
+      "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data/targets/armslegs/r-upperarm-shoulder-muscle-decr.target",
+      "sha256": "ad633eb4c77f9868866472f23d2e413042ce6e051b01b081f8633e999d6e000f"
+    },
+    {
+      "path": "makehuman/data/targets/armslegs/l-upperarm-shoulder-muscle-incr.target",
+      "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data/targets/armslegs/l-upperarm-shoulder-muscle-incr.target",
+      "sha256": "0d1994d9d45b5f7b5d4884262514fee53c6fd111bce1cc931a6fcb69f60aa8b6"
+    },
+    {
+      "path": "makehuman/data/targets/armslegs/r-upperarm-shoulder-muscle-incr.target",
+      "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data/targets/armslegs/r-upperarm-shoulder-muscle-incr.target",
+      "sha256": "33d8d39af985071484836ebda826ab50332408256b1e6d2ab2240d480fd00295"
+    }
+  ]
+}
