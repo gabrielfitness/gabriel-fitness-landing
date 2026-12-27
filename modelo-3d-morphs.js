@@ -7,6 +7,15 @@ export const PRESETS = Object.freeze({
   atletico: Object.freeze({ fat: 0.28, muscle: 0.82 }),
   robusto: Object.freeze({ fat: 0.82, muscle: 0.52 })
 });
+// Independent visual starting points. Female calibration awaits owner review.
+export const PRESETS_BY_SEX = Object.freeze({
+  male: PRESETS,
+  female: Object.freeze({
+    delgado: Object.freeze({ fat: 0.18, muscle: 0.32 }),
+    atletico: Object.freeze({ fat: 0.28, muscle: 0.82 }),
+    robusto: Object.freeze({ fat: 0.82, muscle: 0.52 })
+  })
+});
 export const MORPH_GRID = Object.freeze([
   [0, 0, 'muscle_min__weight_min'], [0, 0.5, 'muscle_min__weight_average'],
   [0, 1, 'muscle_min__weight_max'], [0.5, 0, 'muscle_average__weight_min'],
@@ -37,7 +46,7 @@ export function createBodyMorphs(mesh) {
   const shoulders = ['shoulders_decr', 'shoulders_incr'].map(name => mesh.morphTargetDictionary?.[name]);
   if ([...indices, ...shoulders].some(i => !Number.isInteger(i)) || !mesh.geometry.morphTargetsRelative ||
       mesh.geometry.morphAttributes.position?.length !== 10 || mesh.geometry.morphAttributes.normal?.length !== 10) {
-    throw new Error('The M4 GLB must have 8 M2 morphs and 2 named shoulder morphs');
+    throw new Error('The body GLB must have 8 global morphs and 2 named shoulder morphs');
   }
   let state = { ...NEUTRAL };
   return {

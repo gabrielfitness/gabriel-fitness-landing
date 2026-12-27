@@ -145,3 +145,9 @@ Gabriel González aprobó visualmente el [neutral femenino](docs/m5-1/INFORME.md
 ## M5.2-B — hombros femeninos aprobados
 
 Tras M5.2-A y su ajuste 4V, Gabriel González aprobó visualmente la reducción 0,75 y el aumento 0,875. El [modelo A/B](models/body-female-shoulders.glb) incorpora las amplitudes en sus deltas. Usar el control 0–100 con centro 50, sin volver a multiplicar los pesos por las amplitudes. Los ocho morphs globales permanecen intactos. El [informe de cierre](docs/m5-2-b/INFORME.md) distingue la validación conjunta ejecutada en Work de la auditoría independiente. M5.2-D y M5.3 siguen pendientes de autorización. La interfaz actual y el sitio privado de M4 permanecen sin cambios.
+
+## M5.3 — integración Hombre/Mujer aprobada (2026-12-27)
+
+Tras la consolidación M5.2-D, Gabriel González aprobó para V1 los tres arquetipos femeninos de M5.3 y aceptó el diagnóstico de memoria. El visor mantiene estados independientes por sexo, una sola escena y los seis GLB anteriores sin cambios. El [informe de M5.3](docs/m5-3/INFORME.md) registra la aprobación, la precisión de los controles y el alcance de las pruebas. La etiqueta provisional en el candidato auditado es anterior a la aprobación.
+
+No se demostró una fuga atribuible al visor. La validación física conjunta en iPhone y posteriormente Android queda pendiente. M5.4 requiere autorización expresa. La aprobación de M4 en iPhone solo cubre el visor masculino de aquella etapa.

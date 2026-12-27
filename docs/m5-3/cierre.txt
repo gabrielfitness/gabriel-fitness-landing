@@ -1,0 +1,5 @@
+PASS keyboard, native radio state and 320px width
+Listeners registered on window/document/elements with ID and WebGL2 contexts before/after [ 35, 1 ] [ 35, 1 ]
+PASS B 143.0.7499.0 {"male":{"fat":0.18,"muscle":0.32,"shoulders":0.11},"female":{"fat":0.7480000000000001,"muscle":0.276,"shoulders":0.94},"calls":{"male":2,"female":2},"errors":[]}
+PASS first and secondary 404 + local retry, delayed selection, exact state, cached switches, relative camera, single body and canvas
+PASS 3 presets, shoulders .75, body and camera resets, two states, 10 morphs, no errors 143.0.7499.0 { male: 1, female: 1 }

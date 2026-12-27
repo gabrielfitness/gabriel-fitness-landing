@@ -1,0 +1,28 @@
+import assert from 'node:assert/strict';
+import { createModelCache } from '../modelo-3d-models.js';
+
+const jobs = [];
+const cache = createModelCache(sex => new Promise((resolve,reject) => jobs.push({sex,resolve,reject})));
+const a = cache.request('male'), b = cache.request('female'), c = cache.request('male');
+await Promise.resolve();
+assert.equal(jobs.length, 2);
+const body = {fat:0.18, muscle:0.32};
+jobs[0].resolve(body);
+assert.equal(await a, null);
+assert.equal(await c, body);
+jobs[1].reject(Error('late failure'));
+assert.equal(await b, null);
+assert.equal(await cache.request('male'),body);
+const failed = cache.request('female');
+await Promise.resolve();
+jobs[2].reject(Error('offline'));
+await assert.rejects(failed,/offline/);
+const retry = cache.request('female');
+await Promise.resolve();
+cache.invalidate();
+jobs[3].resolve('female');
+assert.equal(await retry,null);
+assert.equal(await cache.request('female'),'female');
+assert.equal(jobs.length,4);
+await assert.rejects(cache.request('invalid'), RangeError);
+console.log('PASS shared loads, latest wins, stale failure, retry, invalidate, cache, invalid key');

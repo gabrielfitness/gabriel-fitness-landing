@@ -53,3 +53,25 @@
 .muscle-section{border-top:1px solid var(--line);padding-top:16px;margin-top:19px}
 .muscle-section h3{font-size:12px;margin:0;font-weight:650}
 .muscle-section .slider-group{margin-top:13px}
+
+#model-choice{margin-bottom:22px}
+#model-choice legend{float:none;width:auto;font-size:12px;font-weight:650;padding:0;margin-bottom:9px}
+.model-options{display:grid;grid-template-columns:1fr 1fr;background:var(--paper);border-radius:12px;padding:4px;gap:4px}
+.model-options label{position:relative;cursor:pointer}
+.model-options input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.model-options span{display:grid;place-items:center;min-height:44px;border-radius:9px;font-size:13px;font-weight:600;color:var(--muted)}
+.model-options input:checked+span{color:white;background:var(--ink)}
+.model-options input:focus-visible+span{outline:3px solid #526b8b;outline-offset:2px}
+.model-options input:disabled+span{opacity:.5}
+.preset-buttons button:disabled{cursor:not-allowed}
+@media(forced-colors:active){.model-options input:checked+span{outline:2px solid Highlight}}
+
+.preset-buttons button{min-height:44px;justify-content:center}
+@media(max-width:800px){
+  .controls-panel :is(button,input){scroll-margin-top:max(305px,45svh)}
+  .controls-panel .field-help{font-size:11px}
+}
+@media(max-height:520px) and (orientation:landscape){
+  .viewer-panel{position:relative;top:auto;height:90svh;min-height:270px}
+  .controls-panel :is(button,input){scroll-margin-top:8px}
+}

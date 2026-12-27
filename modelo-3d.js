@@ -1,5 +1,6 @@
-import { createBodyMorphs, NEUTRAL, PRESETS, sliderToParameter, parameterToSlider } from './modelo-3d-morphs.js';
-// Isolated M4 viewer. No imports or writes to the landing's scripts or styles.
+import { createModelCache } from "./modelo-3d-models.js";
+import { MORPH_GRID, createBodyMorphs, NEUTRAL, PRESETS_BY_SEX, sliderToParameter, parameterToSlider } from './modelo-3d-morphs.js';
+// Isolated GFIT viewer. No imports or writes to the landing's scripts or styles.
 const viewport = document.querySelector('#viewport');
 const canvas = document.querySelector('#body-canvas');
 const status = document.querySelector('#status');
@@ -7,7 +8,7 @@ const loading = document.querySelector('#loading');
 const controlsField = document.querySelector('#viewer-controls');
 const bodyField = document.querySelector('#body-controls');
 const retry = document.querySelector('#retry');
-retry.addEventListener('click', () => location.reload());
+retry.onclick = () => location.reload();
 
 function fail(message, error) {
   console.error('[GFIT 3D]', error);
@@ -96,60 +97,157 @@ async function start() {
   canvas.addEventListener('webglcontextlost', event => {
     event.preventDefault();
     contextLost = true;
+    selection++;
+    cache.invalidate();
+    choice.disabled = true;
+    if (animation && active) selectPreset('custom');
     cancelBodyAnimation();
     controls.enabled = false;
     fail('La vista 3D se ha interrumpido. Pulsa «Volver a intentar» para recuperarla.', 'WebGL context lost');
   });
+  canvas.addEventListener('webglcontextrestored', () => {
+    contextLost = false;
+    choice.disabled = false;
+    choose(active?.sex ?? requested);
+  });
   document.addEventListener('visibilitychange', render);
   resize();
 
-  const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 20000);
-  let gltf;
-  try {
-    const response = await fetch(new URL('./models/body-male-shoulders.glb', import.meta.url), { signal: controller.signal });
-    if (!response.ok) throw new Error(`Model HTTP ${response.status}`);
-    const data = await response.arrayBuffer();
-    gltf = await new GLTFLoader().parseAsync(data, '');
-  } finally {
-    clearTimeout(timeout);
+  const choice = document.querySelector('#model-choice');
+  const presetHelp = document.querySelector('#preset-help');
+  const maleHelp = presetHelp.textContent;
+  function reflectSelection(sex) {
+    choice.querySelectorAll('input').forEach(input => input.checked = input.value === sex);
   }
-  if (contextLost) return;
-  const body = gltf.scene;
-  let mesh;
-  body.traverse(object => { if (object.isMesh) mesh = object; });
-  if (!mesh) throw new Error('Missing body mesh');
-  const morphs = createBodyMorphs(mesh);
-  // Frame the neutral body, not Three.js' deliberately overconservative sum
-  // of all morph bounds. Camera remains fixed while the body changes shape.
-  const box = new THREE.Box3().setFromBufferAttribute(mesh.geometry.attributes.position);
-  bodySize = box.getSize(new THREE.Vector3());
-  const center = box.getCenter(new THREE.Vector3());
-  body.position.set(-center.x, -box.min.y, -center.z);
-  scene.add(body);
+  choice.addEventListener('change', event => choose(event.target.value));
+  choice.disabled = false;
+  let active, mesh, morphs;
+  let requested = 'male';
+  let selection = 0;
+  const cache = createModelCache(loadModel);
+  const approved = {
+    male: 'ae410c8bfb40420041749297522a3e3737256e7d97cd6adc1f01c3f1f3e6d48b',
+    female: '0eefd8659f42aabd7b6dd5fde2a01efb9d3987a155a3ec2dc998cb532e8a3621'
+  };
+  const names = [...MORPH_GRID.map(row => row[2]), 'shoulders_decr', 'shoulders_incr'];
+
+  async function loadModel(sex) {
+    const url = sex === 'male'
+      ? new URL('./models/body-male-shoulders.glb', import.meta.url)
+      : new URL('./models/body-female-shoulders.glb', import.meta.url);
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 20000);
+    let data;
+    try {
+      const response = await fetch(url, { signal: controller.signal });
+      if (!response.ok) throw new Error('Model HTTP ' + response.status);
+      data = await response.arrayBuffer();
+    } finally {
+      clearTimeout(timeout);
+    }
+    const view = new DataView(data);
+    if (view.getUint32(0, true) !== 0x46546c67 || view.getUint32(4, true) !== 2 ||
+        view.getUint32(8, true) !== data.byteLength) throw new Error('Invalid GLB');
+    if (globalThis.crypto?.subtle) {
+      const hash = new Uint8Array(await crypto.subtle.digest('SHA-256', data));
+      const hex = Array.from(hash, byte => byte.toString(16).padStart(2, '0')).join('');
+      if (hex !== approved[sex]) throw new Error('Unexpected GLB digest');
+    }
+    const { scene: body } = await new GLTFLoader().parseAsync(data, '');
+    const meshes = [];
+    body.traverse(object => { if (object.isMesh) meshes.push(object); });
+    const candidate = meshes[0], geometry = candidate?.geometry;
+    if (meshes.length !== 1 || geometry.index?.count !== 80268 ||
+        names.some((name, i) => candidate.morphTargetDictionary?.[name] !== i) ||
+        ['position', 'normal'].some(key => geometry.attributes[key]?.count !== 13380 ||
+          geometry.morphAttributes[key]?.some(attr => attr.count !== 13380))) {
+      throw new Error('Incompatible body mesh');
+    }
+    const driver = createBodyMorphs(candidate);
+    driver.apply(NEUTRAL.fat, NEUTRAL.muscle, NEUTRAL.shoulders);
+    const box = new THREE.Box3().setFromBufferAttribute(geometry.attributes.position);
+    const center = box.getCenter(new THREE.Vector3());
+    body.position.set(-center.x, -box.min.y, -center.z);
+    return { sex, body, mesh: candidate, morphs: driver, size: box.getSize(new THREE.Vector3()), preset: 'neutral' };
+  }
+
+  function activate(next) {
+    const previous = active;
+    const offset = camera.position.clone().sub(controls.target);
+    const oldFit = fitDistance;
+    if (previous) scene.remove(previous.body);
+    active = next;
+    mesh = next.mesh;
+    morphs = next.morphs;
+    bodySize = next.size;
+    scene.add(next.body);
+    controls.target.set(0, bodySize.y / 2, 0);
+    fit();
+    if (previous) {
+      const frame = renderer.info.render.frame;
+      camera.position.copy(controls.target).add(offset.multiplyScalar(fitDistance / oldFit));
+      controls.update();
+      if (frame === renderer.info.render.frame) render();
+    } else setView(0, true);
+    controls.enabled = true;
+    controlsField.disabled = false;
+    presetHelp.textContent = next.sex === 'male' ? maleHelp :
+      'Arquetipos femeninos provisionales. Pendientes de aprobación visual.';
+    selectPreset(next.preset);
+    showState();
+    viewport.dataset.model = next.sex;
+  }
+
+  async function choose(sex) {
+    if (contextLost) return;
+    if (animation) selectPreset('custom');
+    cancelBodyAnimation();
+    const ticket = ++selection;
+    requested = sex;
+    reflectSelection(sex);
+    const label = sex === 'male' ? 'Hombre' : 'Mujer';
+    retry.hidden = true;
+    bodyField.disabled = true;
+    loading.hidden = Boolean(active);
+    viewport.setAttribute('aria-busy', 'true');
+    viewport.dataset.state = 'loading';
+    status.textContent = 'Cargando modelo · ' + label;
+    let next;
+    try {
+      next = await cache.request(sex);
+    } catch (error) {
+      if (ticket !== selection || contextLost) return;
+      fail('No se pudo cargar el modelo · ' + label + '. Vuelve a intentarlo.', error);
+      if (active) {
+        reflectSelection(active.sex);
+        controlsField.disabled = bodyField.disabled = false;
+        viewport.dataset.state = 'ready';
+      }
+      return;
+    }
+    if (!next || contextLost || ticket !== selection) return;
+    activate(next);
+    loading.hidden = true;
+    bodyField.disabled = false;
+    viewport.setAttribute('aria-busy', 'false');
+    viewport.dataset.state = 'ready';
+    status.textContent = label + ' · ' + bodyLabel.textContent + ' · Listo para personalizar';
+  }
+  retry.onclick = () => contextLost ? location.reload() : choose(requested);
+
   const ground = new THREE.Mesh(new THREE.CircleGeometry(0.48, 64),
     new THREE.MeshBasicMaterial({ color: 0xc8c8c4, transparent: true, opacity: 0.3, depthWrite: false }));
   ground.rotation.x = -Math.PI / 2;
   ground.position.y = -0.008;
   scene.add(ground);
-  controls.target.set(0, bodySize.y / 2, 0);
-  fit();
-  setView(0, true);
-  controls.enabled = true;
-  controlsField.disabled = false;
-  bodyField.disabled = false;
-  loading.hidden = true;
-  viewport.setAttribute('aria-busy', 'false');
-  viewport.dataset.state = 'ready';
-  status.textContent = 'Cuerpo neutral · Listo para personalizar';
-
   const fatInput = document.querySelector('#fat');
   const muscleInput = document.querySelector('#muscle');
   const shouldersInput = document.querySelector('#shoulders');
   const bodyLabel = document.querySelector('#body-label');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-  let animation = 0;
+  let animation = 0, animationId = 0;
   cancelBodyAnimation = () => {
+    animationId++;
     cancelAnimationFrame(animation);
     animation = 0;
     viewport.dataset.animating = 'false';
@@ -166,6 +264,7 @@ async function start() {
     }
   }
   function selectPreset(id) {
+    active.preset = id;
     document.querySelectorAll('[data-preset]').forEach(button =>
       button.setAttribute('aria-pressed', String(button.dataset.preset === id)));
     bodyLabel.textContent = { delgado: 'Delgado', atletico: 'Atlético', robusto: 'Robusto',
@@ -174,26 +273,32 @@ async function start() {
   function transitionTo(target, id) {
     cancelBodyAnimation();
     selectPreset(id);
+    const idAtStart = animationId;
     const from = morphs.state;
     target = { ...from, ...target }; // Presets retain independent shoulder customization.
     const start = performance.now();
     const duration = reducedMotion.matches ? 0 : 420;
     viewport.dataset.animating = 'true';
+    function finish() {
+      morphs.apply(target.fat, target.muscle, target.shoulders);
+      showState();
+      render();
+      cancelBodyAnimation();
+      status.textContent = bodyLabel.textContent + ' · Puedes seguir ajustándolo';
+    }
+    if (!duration) return finish();
     function frame(now) {
+      if (idAtStart !== animationId) return;
       if (contextLost) return cancelBodyAnimation();
-      const progress = duration ? Math.min(1, (now - start) / duration) : 1;
+      const progress = Math.max(0, (now - start) / duration);
+      if (progress >= 1) return finish();
       const ease = progress * progress * (3 - 2 * progress);
       morphs.apply(from.fat + (target.fat - from.fat) * ease,
         from.muscle + (target.muscle - from.muscle) * ease,
         from.shoulders + (target.shoulders - from.shoulders) * ease);
       showState();
       render();
-      if (progress < 1) animation = requestAnimationFrame(frame);
-      else {
-        morphs.apply(target.fat, target.muscle, target.shoulders); // exact, drift-free destination
-        showState(); render(); cancelBodyAnimation();
-        status.textContent = bodyLabel.textContent + ' · Puedes seguir ajustándolo';
-      }
+      animation = requestAnimationFrame(frame);
     }
     animation = requestAnimationFrame(frame);
   }
@@ -210,20 +315,27 @@ async function start() {
   muscleInput.addEventListener('input', manualInput);
   shouldersInput.addEventListener('input', manualInput);
   document.querySelectorAll('[data-preset]').forEach(button => button.addEventListener('click', () =>
-    transitionTo(PRESETS[button.dataset.preset], button.dataset.preset)));
+    transitionTo(PRESETS_BY_SEX[active.sex][button.dataset.preset], button.dataset.preset)));
   document.querySelector('#reset-body').addEventListener('click', () => transitionTo(NEUTRAL, 'neutral'));
-  morphs.apply(NEUTRAL.fat, NEUTRAL.muscle); showState();
+
   viewport.dataset.animating = 'false';
 
   // Read-only, opt-in diagnostics for geometry tests; no client data collected.
   if (new URLSearchParams(location.search).has('qa')) {
-    window.__GFIT_QA__ = Object.freeze({ snapshot: () => {
+    window.__GFIT_QA__ = Object.freeze({ snapshot: (withPositions = true) => {
+      if (!active) return null;
       const vertex = new THREE.Vector3();
-      const positions = new Float32Array(mesh.geometry.attributes.position.count * 3);
+      const positions = new Float32Array(withPositions ? mesh.geometry.attributes.position.count * 3 : 0);
       for (let i = 0; i < positions.length / 3; i++) {
         mesh.getVertexPosition(i, vertex); vertex.toArray(positions, i * 3);
       }
-      return { state: morphs.state, positions: Array.from(positions),
+      return { sex: active.sex, preset: active.preset,
+        roots: scene.children.filter(child => child.isGroup && child.visible).length,
+        resources: { ...renderer.info.memory, programs: renderer.info.programs.length,
+          visibleMaterials: new Set([mesh.material, ground.material]).size },
+        fitDistance, height: bodySize.y, target: controls.target.toArray(),
+        view: camera.position.clone().sub(controls.target).divideScalar(fitDistance).toArray(),
+        state: morphs.state, positions: Array.from(positions),
         influences: [...mesh.morphTargetInfluences], scale: mesh.scale.toArray(),
         morphCount: mesh.geometry.morphAttributes.position.length,
         triangles: mesh.geometry.index.count / 3,
@@ -264,5 +376,6 @@ async function start() {
     event.preventDefault();
     actions[event.key]();
   });
+  await choose('male');
 }
 start().catch(error => fail('No pudimos cargar el modelo. Comprueba tu conexión y vuelve a intentar.', error));

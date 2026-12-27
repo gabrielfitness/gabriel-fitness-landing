@@ -1,0 +1,596 @@
+{
+  "matriz-chromium": {
+    "engine": "chromium",
+    "version": "153.0.8010.0",
+    "calls": {
+      "male": 1,
+      "female": 1
+    },
+    "errors": [],
+    "presets": [
+      [
+        "male",
+        "delgado",
+        0,
+        {
+          "fat": 0.18,
+          "muscle": 0.32,
+          "shoulders": 0
+        }
+      ],
+      [
+        "male",
+        "delgado",
+        50,
+        {
+          "fat": 0.18,
+          "muscle": 0.32,
+          "shoulders": 0.5
+        }
+      ],
+      [
+        "male",
+        "delgado",
+        100,
+        {
+          "fat": 0.18,
+          "muscle": 0.32,
+          "shoulders": 1
+        }
+      ],
+      [
+        "male",
+        "atletico",
+        0,
+        {
+          "fat": 0.28,
+          "muscle": 0.82,
+          "shoulders": 0
+        }
+      ],
+      [
+        "male",
+        "atletico",
+        50,
+        {
+          "fat": 0.28,
+          "muscle": 0.82,
+          "shoulders": 0.5
+        }
+      ],
+      [
+        "male",
+        "atletico",
+        100,
+        {
+          "fat": 0.28,
+          "muscle": 0.82,
+          "shoulders": 1
+        }
+      ],
+      [
+        "male",
+        "robusto",
+        0,
+        {
+          "fat": 0.82,
+          "muscle": 0.52,
+          "shoulders": 0
+        }
+      ],
+      [
+        "male",
+        "robusto",
+        50,
+        {
+          "fat": 0.82,
+          "muscle": 0.52,
+          "shoulders": 0.5
+        }
+      ],
+      [
+        "male",
+        "robusto",
+        100,
+        {
+          "fat": 0.82,
+          "muscle": 0.52,
+          "shoulders": 1
+        }
+      ],
+      [
+        "female",
+        "delgado",
+        0,
+        {
+          "fat": 0.18,
+          "muscle": 0.32,
+          "shoulders": 0
+        }
+      ],
+      [
+        "female",
+        "delgado",
+        50,
+        {
+          "fat": 0.18,
+          "muscle": 0.32,
+          "shoulders": 0.5
+        }
+      ],
+      [
+        "female",
+        "delgado",
+        100,
+        {
+          "fat": 0.18,
+          "muscle": 0.32,
+          "shoulders": 1
+        }
+      ],
+      [
+        "female",
+        "atletico",
+        0,
+        {
+          "fat": 0.28,
+          "muscle": 0.82,
+          "shoulders": 0
+        }
+      ],
+      [
+        "female",
+        "atletico",
+        50,
+        {
+          "fat": 0.28,
+          "muscle": 0.82,
+          "shoulders": 0.5
+        }
+      ],
+      [
+        "female",
+        "atletico",
+        100,
+        {
+          "fat": 0.28,
+          "muscle": 0.82,
+          "shoulders": 1
+        }
+      ],
+      [
+        "female",
+        "robusto",
+        0,
+        {
+          "fat": 0.82,
+          "muscle": 0.52,
+          "shoulders": 0
+        }
+      ],
+      [
+        "female",
+        "robusto",
+        50,
+        {
+          "fat": 0.82,
+          "muscle": 0.52,
+          "shoulders": 0.5
+        }
+      ],
+      [
+        "female",
+        "robusto",
+        100,
+        {
+          "fat": 0.82,
+          "muscle": 0.52,
+          "shoulders": 1
+        }
+      ]
+    ],
+    "resets": [
+      [
+        "male",
+        13380,
+        {
+          "fat": 0.5,
+          "muscle": 0.5,
+          "shoulders": 0.5
+        },
+        {
+          "fat": 0.28,
+          "muscle": 0.82,
+          "shoulders": 0.5
+        }
+      ],
+      [
+        "female",
+        13380,
+        {
+          "fat": 0.5,
+          "muscle": 0.5,
+          "shoulders": 0.5
+        },
+        {
+          "fat": 0.28,
+          "muscle": 0.82,
+          "shoulders": 0.5
+        }
+      ]
+    ],
+    "returnsPerSex": 20,
+    "transition": [
+      {
+        "sex": "male",
+        "partial": {
+          "fat": 0.27842647696792777,
+          "muscle": 0.8121323848396387,
+          "shoulders": 0.5
+        },
+        "manual": {
+          "fat": 0.38,
+          "muscle": 0.8116814891498605,
+          "shoulders": 0.5
+        },
+        "final": {
+          "fat": 0.18,
+          "muscle": 0.32,
+          "shoulders": 0.5
+        }
+      },
+      {
+        "sex": "female",
+        "partial": {
+          "fat": 0.2782552990740705,
+          "muscle": 0.8112764953703522,
+          "shoulders": 0.5
+        },
+        "manual": {
+          "fat": 0.38,
+          "muscle": 0.8112604912979557,
+          "shoulders": 0.5
+        },
+        "final": {
+          "fat": 0.18,
+          "muscle": 0.32,
+          "shoulders": 0.5
+        }
+      }
+    ],
+    "originalSHA256": "7d1a69fccbcd2630a8f4f7652de7bc96f6dca29a1200e6e63010c70c1ba5f5f3",
+    "casesCount": 126
+  },
+  "matriz-webkit": {
+    "engine": "webkit",
+    "version": "27.2",
+    "calls": {
+      "male": 1,
+      "female": 1
+    },
+    "errors": [],
+    "presets": [
+      [
+        "male",
+        "delgado",
+        0,
+        {
+          "fat": 0.18,
+          "muscle": 0.32,
+          "shoulders": 0
+        }
+      ],
+      [
+        "male",
+        "delgado",
+        50,
+        {
+          "fat": 0.18,
+          "muscle": 0.32,
+          "shoulders": 0.5
+        }
+      ],
+      [
+        "male",
+        "delgado",
+        100,
+        {
+          "fat": 0.18,
+          "muscle": 0.32,
+          "shoulders": 1
+        }
+      ],
+      [
+        "male",
+        "atletico",
+        0,
+        {
+          "fat": 0.28,
+          "muscle": 0.82,
+          "shoulders": 0
+        }
+      ],
+      [
+        "male",
+        "atletico",
+        50,
+        {
+          "fat": 0.28,
+          "muscle": 0.82,
+          "shoulders": 0.5
+        }
+      ],
+      [
+        "male",
+        "atletico",
+        100,
+        {
+          "fat": 0.28,
+          "muscle": 0.82,
+          "shoulders": 1
+        }
+      ],
+      [
+        "male",
+        "robusto",
+        0,
+        {
+          "fat": 0.82,
+          "muscle": 0.52,
+          "shoulders": 0
+        }
+      ],
+      [
+        "male",
+        "robusto",
+        50,
+        {
+          "fat": 0.82,
+          "muscle": 0.52,
+          "shoulders": 0.5
+        }
+      ],
+      [
+        "male",
+        "robusto",
+        100,
+        {
+          "fat": 0.82,
+          "muscle": 0.52,
+          "shoulders": 1
+        }
+      ],
+      [
+        "female",
+        "delgado",
+        0,
+        {
+          "fat": 0.18,
+          "muscle": 0.32,
+          "shoulders": 0
+        }
+      ],
+      [
+        "female",
+        "delgado",
+        50,
+        {
+          "fat": 0.18,
+          "muscle": 0.32,
+          "shoulders": 0.5
+        }
+      ],
+      [
+        "female",
+        "delgado",
+        100,
+        {
+          "fat": 0.18,
+          "muscle": 0.32,
+          "shoulders": 1
+        }
+      ],
+      [
+        "female",
+        "atletico",
+        0,
+        {
+          "fat": 0.28,
+          "muscle": 0.82,
+          "shoulders": 0
+        }
+      ],
+      [
+        "female",
+        "atletico",
+        50,
+        {
+          "fat": 0.28,
+          "muscle": 0.82,
+          "shoulders": 0.5
+        }
+      ],
+      [
+        "female",
+        "atletico",
+        100,
+        {
+          "fat": 0.28,
+          "muscle": 0.82,
+          "shoulders": 1
+        }
+      ],
+      [
+        "female",
+        "robusto",
+        0,
+        {
+          "fat": 0.82,
+          "muscle": 0.52,
+          "shoulders": 0
+        }
+      ],
+      [
+        "female",
+        "robusto",
+        50,
+        {
+          "fat": 0.82,
+          "muscle": 0.52,
+          "shoulders": 0.5
+        }
+      ],
+      [
+        "female",
+        "robusto",
+        100,
+        {
+          "fat": 0.82,
+          "muscle": 0.52,
+          "shoulders": 1
+        }
+      ]
+    ],
+    "resets": [
+      [
+        "male",
+        13380,
+        {
+          "fat": 0.5,
+          "muscle": 0.5,
+          "shoulders": 0.5
+        },
+        {
+          "fat": 0.28,
+          "muscle": 0.82,
+          "shoulders": 0.5
+        }
+      ],
+      [
+        "female",
+        13380,
+        {
+          "fat": 0.5,
+          "muscle": 0.5,
+          "shoulders": 0.5
+        },
+        {
+          "fat": 0.28,
+          "muscle": 0.82,
+          "shoulders": 0.5
+        }
+      ]
+    ],
+    "returnsPerSex": 20,
+    "transition": [
+      {
+        "sex": "male",
+        "partial": {
+          "fat": 0.27792186588921286,
+          "muscle": 0.8096093294460641,
+          "shoulders": 0.5
+        },
+        "manual": {
+          "fat": 0.38,
+          "muscle": 0.8066531549590543,
+          "shoulders": 0.5
+        },
+        "final": {
+          "fat": 0.18,
+          "muscle": 0.32,
+          "shoulders": 0.5
+        }
+      },
+      {
+        "sex": "female",
+        "partial": {
+          "fat": 0.27824497084548105,
+          "muscle": 0.8112248542274052,
+          "shoulders": 0.5
+        },
+        "manual": {
+          "fat": 0.38,
+          "muscle": 0.8099891375799891,
+          "shoulders": 0.5
+        },
+        "final": {
+          "fat": 0.18,
+          "muscle": 0.32,
+          "shoulders": 0.5
+        }
+      }
+    ],
+    "originalSHA256": "6b8b690461c2819d33f7de6e54080458e439daaf0b43d1131ea810754c3f4bfd",
+    "casesCount": 126
+  },
+  "fallos": {
+    "engine": "chromium",
+    "version": "153.0.8010.0",
+    "calls": {
+      "male": 1,
+      "female": 3
+    },
+    "errors": [],
+    "corruptedPayloadRejected": true,
+    "timeoutMs": 20021,
+    "originalSHA256": "6d53d0ef408d6a908cf6812fc4cb447ef19efbef8f39b16a653a408f7a4f738d"
+  },
+  "concurrencia": {
+    "engine": "chromium",
+    "version": "153.0.8010.0",
+    "calls": {
+      "male": 1,
+      "female": 1
+    },
+    "errors": [],
+    "selections": 20,
+    "last": "female",
+    "late": "male",
+    "originalSHA256": "68a1e20b8f8011b084a950c8f8098017f0ffd7ccea0a619164e164fc6e75e5ef"
+  },
+  "rendimiento": {
+    "engine": "chromium",
+    "version": "153.0.8010.0",
+    "calls": {
+      "male": 1,
+      "female": 1
+    },
+    "errors": [],
+    "p50": 33.20000000001164,
+    "p95": 33.40000000002328,
+    "fps": {
+      "female": {
+        "frames": 192,
+        "rendered": 192,
+        "duration": 3200,
+        "fps": 60
+      },
+      "male": {
+        "frames": 173,
+        "rendered": 173,
+        "duration": 3201.5,
+        "fps": 54.03717007652663
+      }
+    },
+    "extraIdleFrames": 0,
+    "originalSHA256": "98aa2efc48052e8ba305cab484e416bc9c0d4d300301bd6b9dcaad45a73dc903",
+    "runsCount": 100
+  },
+  "integridad": {
+    "hashes": {
+      "models/body-male.glb": "86a11458b855aab4bc29dbce7fbabdc2d63b4315f4a0b656af84ce56a410f233",
+      "models/body-male-parametric.glb": "005b55f374e58b3f8d78c2184a38aeb520699c3f6fdff0bae0a2defe3eb0e327",
+      "models/body-male-shoulders.glb": "ae410c8bfb40420041749297522a3e3737256e7d97cd6adc1f01c3f1f3e6d48b",
+      "models/body-female.glb": "3f72e26e049afb984ff84baf6f0d510f177bc1eb4e43a12940bb6345d62e6fd2",
+      "models/body-female-parametric.glb": "0df0a040cd4876f3bbb9da2c218d61aeaa7ab1e2441924ba1138bc20a87c6818",
+      "models/body-female-shoulders.glb": "0eefd8659f42aabd7b6dd5fde2a01efb9d3987a155a3ec2dc998cb532e8a3621"
+    },
+    "neutralAndGlobalAccessorsEqual": true,
+    "correction": [
+      4,
+      28
+    ],
+    "shoulderLeak": false,
+    "originalSHA256": "151f5995e93de538cdf0c4a18363453816bad2718eb85bef817c9be3e4941847"
+  }
+}
