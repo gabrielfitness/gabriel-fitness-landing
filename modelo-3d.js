@@ -192,7 +192,7 @@ async function start() {
     controls.enabled = true;
     controlsField.disabled = false;
     presetHelp.textContent = next.sex === 'male' ? maleHelp :
-      'Arquetipos femeninos provisionales. Pendientes de aprobación visual.';
+      'Arquetipos femeninos: Delgado, Atlético y Robusto.';
     selectPreset(next.preset);
     showState();
     viewport.dataset.model = next.sex;

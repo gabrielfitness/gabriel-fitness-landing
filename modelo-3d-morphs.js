@@ -7,7 +7,7 @@ export const PRESETS = Object.freeze({
   atletico: Object.freeze({ fat: 0.28, muscle: 0.82 }),
   robusto: Object.freeze({ fat: 0.82, muscle: 0.52 })
 });
-// Independent visual starting points. Female calibration awaits owner review.
+// Independent visual starting points. The owner approved all three female presets for V1.
 export const PRESETS_BY_SEX = Object.freeze({
   male: PRESETS,
   female: Object.freeze({

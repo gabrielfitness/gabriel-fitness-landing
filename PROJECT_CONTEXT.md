@@ -155,3 +155,13 @@ No se demostró una fuga atribuible al visor. La validación física conjunta en
 ## M5.4 — validación física satisfactoria en iPhone (2026-12-27)
 
 M5.3 permanece completado. Gabriel González validó ambos modelos en Safari en un iPhone 17 Pro Max. El [informe de M5.4](docs/m5-4/INFORME.md) recoge el expediente preparado y auditado independientemente, con nueve pruebas aprobadas y cero incidencias físicas reportadas. La recuperación ante fallos naturales quedó sin observar. Android físico sigue pendiente. La publicación documental requiere aprobación posterior y el siguiente milestone aún no está autorizado.
+
+## M5.4.1 — mantenimiento editorial y decisión Android
+
+El propietario aprobó Delgado, Atlético y Robusto para el modelo femenino de la V1 en M5.3. Se actualizan únicamente el aviso del visor y el comentario sobre esa aprobación. Se conservan la geometría, los valores y el comportamiento del visor.
+
+La validación física satisfactoria de M5.4 se limita a Safari en el iPhone 17 Pro Max evaluado. Se mantienen los resultados y las limitaciones de las pruebas automatizadas de [M5.3](docs/m5-3/INFORME.md). La decisión sobre Android no afecta al cierre de [M5.4](docs/m5-4/INFORME.md) ni requiere repetir las pruebas de Safari.
+
+**Android físico — prueba no ejecutada.** Al no disponer de un dispositivo Android, el propietario dispensa esta prueba como requisito para continuar la V1 y acepta el riesgo residual de compatibilidad sin verificar en hardware real. La prueba podrá realizarse más adelante si se dispone de un dispositivo.
+
+Mantenimiento preparado, pendiente de autorización de publicación. M5.5 aún no está autorizado.
