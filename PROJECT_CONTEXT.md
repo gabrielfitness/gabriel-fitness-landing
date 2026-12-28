@@ -151,3 +151,7 @@ Tras M5.2-A y su ajuste 4V, Gabriel González aprobó visualmente la reducción 
 Tras la consolidación M5.2-D, Gabriel González aprobó para V1 los tres arquetipos femeninos de M5.3 y aceptó el diagnóstico de memoria. El visor mantiene estados independientes por sexo, una sola escena y los seis GLB anteriores sin cambios. El [informe de M5.3](docs/m5-3/INFORME.md) registra la aprobación, la precisión de los controles y el alcance de las pruebas. La etiqueta provisional en el candidato auditado es anterior a la aprobación.
 
 No se demostró una fuga atribuible al visor. La validación física conjunta en iPhone y posteriormente Android queda pendiente. M5.4 requiere autorización expresa. La aprobación de M4 en iPhone solo cubre el visor masculino de aquella etapa.
+
+## M5.4 — validación física satisfactoria en iPhone (2026-12-27)
+
+M5.3 permanece completado. Gabriel González validó ambos modelos en Safari en un iPhone 17 Pro Max. El [informe de M5.4](docs/m5-4/INFORME.md) recoge el expediente preparado y auditado independientemente, con nueve pruebas aprobadas y cero incidencias físicas reportadas. La recuperación ante fallos naturales quedó sin observar. Android físico sigue pendiente. La publicación documental requiere aprobación posterior y el siguiente milestone aún no está autorizado.
